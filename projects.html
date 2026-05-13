@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html>
+
+
+<!-- Mirrored from 7folds.co.in/projects.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 21 Apr 2026 13:41:46 GMT -->
+<head>
+
+	<meta charset="UTF-8">
+
+    <link rel="Shortcut Icon" type="image/jpg" href="images/favicon.ico" />
+
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1" />
+
+    <!--[if IE]>
+
+            <script src="js/html5.js"></script>
+
+    <![endif]-->
+
+	<title>Sevenfolds</title>
+
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+
+    <link rel="stylesheet" type="text/css" href="css/media_queries.css" />
+
+    <link rel="stylesheet" type="text/css" href="css/jquery.fancybox.css" media="screen" />
+
+
+
+</head>
+
+<body style="overflow:visible;">
+
+    <div class="pagewrapper">
+
+    	<header>
+
+            <!--<div class="logo"><a href="index.html" title="home"><img src="images/logo_sevenfolds.jpg" alt="sevenfolds" /></a></div>-->
+
+        </header>
+
+        <nav>
+
+        	<ul>
+
+            	<li><a href="home.html" title="home">home</a></li>
+
+                <li><a href="aboutus.html" title="about us">about us</a></li>
+
+                <li><a href="team.html" title="team">team</a></li>
+
+                <li class="select"><a href="projects.html" title="projects">projects</a></li>
+
+                <li><a href="enquiry.html" title="enquiry">enquiry</a></li>
+
+                <li><a href="contactus.html" title="contact us">contact us</a></li>
+
+            </ul>
+
+        </nav>
+
+        <div class="bannerwrapper btmmargin">
+
+        	<div class="insidebanner">
+
+            	<img src="images/banner_aboutus.jpg" alt="" />
+
+                <span class="inside_bluepatch"></span>
+
+            </div>
+
+        </div>
+
+        <div class="contentwrapper">
+
+        	<div class="content">
+
+            	<div class="project">
+
+                    <div class="project_left">
+
+                    	<div class="project_leftimg">
+
+                            <img src="images/projects.jpg" style="margin:35px 0 0;" alt="" />
+
+                        </div>
+
+                    </div>
+
+                    <div class="project_right">
+
+                    	<div class="project_rightimg">
+
+                            <img src="images/seven.png" alt="" />
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="projectwrapper">
+					<h1 style="text-align: center; padding-top: 80px; text-transform: uppercase; color: #0d285d;"> Page Under Construction</h1>
+
+
+                            
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+
+        	<div class="footerinner">
+
+            	<div class="addresswrapper">
+
+                    <h3>Address</h3>
+
+                    <p>807 Sri Krishna, Opp. Laxmi industrial estate<br/>New link Road, Andheri West<br/>Mumbai - 400053.</p>
+
+                </div>
+
+                <div class="socialmedia">
+
+                    <p>Tel: +91 26733666/7/8<br/><a href="mailto:contact@7folds.co.in" title="contact@7folds.co.in">contact@7folds.co.in</a></p>
+
+                    <p>
+
+                    <a href="#" title="Facebook"><img src="images/icon_facebook.png" alt="" /></a>
+
+                    <a href="#" title="Instagram"><img src="images/icon_instagram.png" alt="" /></a>
+
+                    </p>
+
+                </div>
+
+                <div class="copyright">
+
+                    <p>copyright  2014 | 7folds.co.in</p>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+<script type='text/javascript' src='js/jquery-1.8.3.js'></script>
+
+<script type='text/javascript' src="js/turn.min.js"></script>
+
+<script type="text/javascript" src="js/jquery.fancybox.js"></script>
+
+<script type="text/javascript">
+
+	$(document).ready(function() {
+
+		$('.fancybox').fancybox();
+
+		$('.fancybox').click(function() {
+
+
+
+		$('.on').css('height','auto');
+
+
+
+	});
+
+		$('.t').css('display','none');
+
+	});
+
+</script>
+
+        
+
+<script type='text/javascript'>//<![CDATA[ 
+
+
+
+	/*
+
+	* Turn.js responsive book
+
+	*/
+
+	
+
+	/*globals window, document, $*/
+
+	
+
+	(function () {
+
+	'use strict';
+
+	
+
+	var module = {
+
+	ratio: 1.38,
+
+	init: function (id) {
+
+	var me = this;
+
+	
+
+	// if older browser then don't run javascript
+
+	if (document.addEventListener) {
+
+	this.el = document.getElementById(id);
+
+	this.resize();
+
+	this.plugins();
+
+	
+
+	// on window resize, update the plugin size
+
+	window.addEventListener('resize', function (e) {
+
+	var size = me.resize();
+
+	$(me.el).turn('size', size.width, size.height);
+
+	});
+
+	}
+
+	},
+
+	resize: function () {
+
+	// reset the width and height to the css defaults
+
+	this.el.style.width = '';
+
+	this.el.style.height = '';
+
+	
+
+	var width = this.el.clientWidth,
+
+	height = Math.round(width / this.ratio),
+
+	padded = Math.round(document.body.clientHeight * 0.9);
+
+	
+
+	// if the height is too big for the window, constrain it
+
+	if (height > padded) {
+
+	height = padded;
+
+	width = Math.round(height * this.ratio);
+
+	}
+
+	
+
+	// set the width and height matching the aspect ratio
+
+	this.el.style.width = width + 'px';
+
+	this.el.style.height = height + 'px';
+
+	
+
+	return {
+
+	width: width,
+
+	height: height
+
+	};
+
+	},
+
+	plugins: function () {
+
+	// run the plugin
+
+	$(this.el).turn({
+
+	gradients: true,
+
+	acceleration: true
+
+	});
+
+	// hide the body overflow
+
+	document.body.className = 'hide-overflow';
+
+	}
+
+	};
+
+	
+
+	module.init('book');
+
+	}());
+
+	//]]>  
+
+
+
+</script>       
+
+</body>
+
+
+<!-- Mirrored from 7folds.co.in/projects.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 21 Apr 2026 13:41:48 GMT -->
+</html>
+

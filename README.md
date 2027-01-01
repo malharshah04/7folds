@@ -241,6 +241,8 @@ The listings disagree on prices, so the website shows none. They also differ on 
 
 ## Credits
 
+**Designed and built by [Malhar Shah](https://github.com/malharshah04).**
+
 - The logo and photographs come from the earlier Sevenfolds website and belong to their owners.
 - The building illustrations and the sketch map were drawn for this redesign.
 - The fonts are Alegreya and Figtree, under the SIL Open Font License in `fonts/LICENSE.txt`.

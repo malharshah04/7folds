@@ -1,6 +1,7 @@
 {
   "name": "7folds",
   "version": "1.0.0",
+  "author": "Malhar Shah",
   "private": true,
   "description": "Website redesign for Sevenfolds, with Firebase storage",
   "scripts": {

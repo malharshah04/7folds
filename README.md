@@ -2,8 +2,6 @@
 
 A complete redesign of the Sevenfolds website, a Mumbai real estate company that builds and redevelops homes. It is a plain HTML, CSS and JavaScript website with Firebase Firestore as its database.
 
-> This is a redesign concept, not the official Sevenfolds website.
-
 **No Firebase project is connected.** The database code is ready, but every key is blank. Until you add yours, the website shows the details saved in `js/data.js` and sends nothing anywhere.
 
 ## Features

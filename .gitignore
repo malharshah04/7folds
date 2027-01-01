@@ -1,0 +1,12 @@
+node_modules/
+.firebase/
+serviceAccountKey.json
+*firebase-adminsdk*.json
+.env
+.env.*
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

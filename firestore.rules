@@ -1,0 +1,37 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Everyone can read the projects and team. Edit them in the Firebase console.
+    match /projects/{id} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /team/{id} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Visitors can send an enquiry, but nobody can read or change one from the website.
+    match /enquiries/{id} {
+      allow create: if validEnquiry(request.resource.data);
+      allow read, update, delete: if false;
+    }
+
+    function text(data, field, max) {
+      return data[field] is string && data[field].size() <= max;
+    }
+    function validEnquiry(d) {
+      return d.keys().hasOnly(['name', 'email', 'mobile', 'company', 'designation',
+                               'address', 'country', 'project', 'message', 'status', 'createdAt'])
+        && text(d, 'name', 200) && d.name.size() > 0
+        && text(d, 'message', 2000) && d.message.size() > 0
+        && text(d, 'email', 200) && text(d, 'mobile', 200)
+        && (d.email.size() > 0 || d.mobile.size() > 0)
+        && text(d, 'company', 200) && text(d, 'designation', 200)
+        && text(d, 'address', 200) && text(d, 'country', 200) && text(d, 'project', 200)
+        && d.status == 'new'
+        && d.createdAt == request.time;
+    }
+  }
+}
